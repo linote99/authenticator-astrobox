@@ -1,0 +1,19 @@
+{
+  "api_level": 4,
+  "author": "linote",
+  "description": "腕上验证器：配置 2FA 分组与密钥（手动 Base32 密钥或粘贴 otpauth 链接导入）同步到手环生成验证码。免费版限 3 个账号；完整版无限账号 + 应用密码 + 周期设置，插件内激活。",
+  "entry": "plugin.wasm",
+  "icon": "icon.png",
+  "name": "腕上验证器",
+  "permissions": [
+    "device",
+    "interconnect",
+    "register_interconnect_recv",
+    "dialog",
+    "network",
+    "account.profile"
+  ],
+  "version": "1.5.4",
+  "wasi_version": 3,
+  "website": "https://www.linote.top"
+}
