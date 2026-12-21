@@ -13,7 +13,7 @@
     "network",
     "account.profile"
   ],
-  "version": "1.5.4",
+  "version": "1.5.5",
   "wasi_version": 3,
   "website": "https://www.linote.top"
 }
