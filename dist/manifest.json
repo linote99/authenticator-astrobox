@@ -1,7 +1,7 @@
 {
   "api_level": 4,
   "author": "linote",
-  "description": "腕上验证器：配置 2FA 分组与密钥（手动 Base32 密钥或粘贴 otpauth 链接导入）同步到手环生成验证码。免费版限 3 个账号；完整版无限账号 + 应用密码 + 周期设置，插件内激活。",
+  "description": "腕上验证器：插件分「账号配置」「完整版功能」「激活」三个页签（未激活时完整版功能置灰）。支持标准 TOTP/HOTP 密钥：手动 Base32 密钥（TOTP/SHA1/6位）、otpauth://totp 与 otpauth://hotp 链接（SHA1/SHA256/SHA512、6/8位）、本应用 JSON 备份；不支持 Steam 令牌、推送/短信验证码、Passkey 及其它应用加密备份。导入确认后插件本地密钥自动删除。免费版限 3 个账号；完整版无限账号 + 应用密码 + 周期设置 + 从手环读取导出密钥（匹配绑定型号才可导出）。",
   "entry": "plugin.wasm",
   "icon": "icon.png",
   "name": "腕上验证器",
@@ -13,7 +13,7 @@
     "network",
     "account.profile"
   ],
-  "version": "1.5.5",
+  "version": "1.5.12",
   "wasi_version": 3,
   "website": "https://www.linote.top"
 }
