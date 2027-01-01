@@ -15,7 +15,7 @@
     "browser",
     "thirdpartyapp"
   ],
-  "version": "1.8.35",
+  "version": "1.8.36",
   "wasi_version": 3,
   "website": "https://www.linote.top"
 }
